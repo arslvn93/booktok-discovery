@@ -1,0 +1,5 @@
+{
+  "name": "BookTok Discovery",
+  "description": "A premium, mobile-first application that extracts book details from TikTok videos using AI.",
+  "requestFramePermissions": []
+}
